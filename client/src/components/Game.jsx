@@ -4,17 +4,26 @@ import RoundResult from './RoundResult';
 import SequenceRepeat from '../minigames/SequenceRepeat';
 import WheresWaldo from '../minigames/WheresWaldo';
 import ColorFlood from '../minigames/ColorFlood';
+import FlashMemory from '../minigames/FlashMemory';
+import SpotDifference from '../minigames/SpotDifference';
+import MemoryMatch from '../minigames/MemoryMatch';
 
 const MINIGAME_COMPONENTS = {
   'sequence-repeat': SequenceRepeat,
   'wheres-waldo': WheresWaldo,
-  'color-flood': ColorFlood
+  'color-flood': ColorFlood,
+  'flash-memory': FlashMemory,
+  'spot-difference': SpotDifference,
+  'memory-match': MemoryMatch
 };
 
 const MINIGAME_NAMES = {
   'sequence-repeat': 'Simon Says',
   'wheres-waldo': 'Trova l\'intruso',
-  'color-flood': 'Color Flood'
+  'color-flood': 'Color Flood',
+  'flash-memory': 'Flash Memory',
+  'spot-difference': 'Trova le Differenze',
+  'memory-match': 'Memory'
 };
 
 export default function Game({ minigame, round, scores, playerId, roundResult, onComplete }) {

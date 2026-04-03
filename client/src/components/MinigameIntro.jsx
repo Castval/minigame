@@ -16,6 +16,21 @@ const MINIGAME_INFO = {
     name: 'Color Flood',
     icon: '🎨',
     description: 'Partendo dall\'angolo in alto a sinistra, scegli un colore per espandere la tua area. Le celle adiacenti dello stesso colore vengono assorbite. Riempi tutta la griglia il prima possibile!'
+  },
+  'flash-memory': {
+    name: 'Flash Memory',
+    icon: '🧠',
+    description: 'Una griglia con alcune celle evidenziate apparira\' per 3 secondi. Memorizza la posizione delle celle colorate, poi riproducile toccandole! Tocchi sbagliati ti rallentano.'
+  },
+  'spot-difference': {
+    name: 'Trova le Differenze',
+    icon: '👀',
+    description: 'Due griglie di emoji quasi identiche appaiono affiancate. Trova e tocca le 4 celle che sono diverse tra le due griglie! Tocco sbagliato = breve blocco.'
+  },
+  'memory-match': {
+    name: 'Memory',
+    icon: '🃏',
+    description: 'Griglia di carte coperte: toccane due per girarle. Se sono uguali restano scoperte, altrimenti si rigirano. Trova tutte le 8 coppie il prima possibile!'
   }
 };
 

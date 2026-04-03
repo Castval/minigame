@@ -4,7 +4,10 @@ import socket from '../socket';
 const MINIGAMES = [
   { type: 'sequence-repeat', name: 'Simon Says' },
   { type: 'wheres-waldo', name: 'Trova l\'intruso' },
-  { type: 'color-flood', name: 'Color Flood' }
+  { type: 'color-flood', name: 'Color Flood' },
+  { type: 'flash-memory', name: 'Flash Memory' },
+  { type: 'spot-difference', name: 'Trova le Differenze' },
+  { type: 'memory-match', name: 'Memory' }
 ];
 
 export default function TestMode({ onStart, onExit }) {
