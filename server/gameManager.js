@@ -36,10 +36,15 @@ class GameManager {
   }
 
   generateMinigameSequence() {
-    // Pick 10 random unique minigames from the full pool, +1 for possible tiebreaker
     const types = Object.keys(minigames);
+    // Shuffle all types
     const shuffled = [...types].sort(() => Math.random() - 0.5);
-    return shuffled.slice(0, 11);
+    // Take 10 unique minigames
+    const sequence = shuffled.slice(0, 10);
+    // Add 1 extra for possible tiebreaker (random from pool, different from last)
+    const tiebreaker = shuffled.find(t => t !== sequence[sequence.length - 1]) || shuffled[0];
+    sequence.push(tiebreaker);
+    return sequence;
   }
 
   joinRoom(roomCode, playerId, playerName) {
