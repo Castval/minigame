@@ -7,6 +7,10 @@ import ColorFlood from '../minigames/ColorFlood';
 import FlashMemory from '../minigames/FlashMemory';
 import SpotDifference from '../minigames/SpotDifference';
 import MemoryMatch from '../minigames/MemoryMatch';
+import WordScramble from '../minigames/WordScramble';
+import ColorMatch from '../minigames/ColorMatch';
+import TileSlide from '../minigames/TileSlide';
+import TapInOrder from '../minigames/TapInOrder';
 
 const MINIGAME_COMPONENTS = {
   'sequence-repeat': SequenceRepeat,
@@ -14,7 +18,11 @@ const MINIGAME_COMPONENTS = {
   'color-flood': ColorFlood,
   'flash-memory': FlashMemory,
   'spot-difference': SpotDifference,
-  'memory-match': MemoryMatch
+  'memory-match': MemoryMatch,
+  'word-scramble': WordScramble,
+  'color-match': ColorMatch,
+  'tile-slide': TileSlide,
+  'tap-in-order': TapInOrder
 };
 
 const MINIGAME_NAMES = {
@@ -23,7 +31,11 @@ const MINIGAME_NAMES = {
   'color-flood': 'Color Flood',
   'flash-memory': 'Flash Memory',
   'spot-difference': 'Trova le Differenze',
-  'memory-match': 'Memory'
+  'memory-match': 'Memory',
+  'word-scramble': 'Anagramma',
+  'color-match': 'Stroop Test',
+  'tile-slide': 'Tile Slide',
+  'tap-in-order': 'Tap in Order'
 };
 
 export default function Game({ minigame, round, scores, playerId, roundResult, onComplete }) {

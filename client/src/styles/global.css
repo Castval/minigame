@@ -691,6 +691,473 @@ body {
   border-color: var(--accent);
 }
 
+/* Word Scramble Minigame */
+.word-scramble {
+  align-items: center;
+  gap: 20px;
+}
+
+.scramble-info {
+  text-align: center;
+}
+
+.scramble-answer {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.answer-slot {
+  width: 40px;
+  height: 48px;
+  border-radius: 8px;
+  border: 2px solid var(--secondary);
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+  transition: border-color 0.2s;
+}
+
+.answer-slot.filled {
+  border-color: var(--accent);
+}
+
+.scramble-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 320px;
+}
+
+.letter-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  border: none;
+  background: var(--secondary);
+  color: var(--text);
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.15s;
+}
+
+.letter-btn:active {
+  transform: scale(0.9);
+}
+
+.letter-btn.used {
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+/* Color Match (Stroop) Minigame */
+.color-match {
+  align-items: center;
+  gap: 20px;
+}
+
+.color-match-info {
+  text-align: center;
+}
+
+.color-match-word {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.color-match-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  width: 100%;
+  max-width: 340px;
+}
+
+.color-match-btn {
+  padding: 14px 0;
+  border-radius: 12px;
+  border: none;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex: 1 1 calc(50% - 10px);
+  min-width: 100px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  transition: transform 0.1s, opacity 0.15s;
+}
+
+.color-match-btn:active {
+  transform: scale(0.94);
+}
+
+.color-match-btn:last-child:nth-child(odd) {
+  flex: 0 1 calc(50% - 10px);
+}
+
+/* Pattern Builder Minigame */
+.pattern-builder {
+  align-items: center;
+  gap: 16px;
+}
+
+.pattern-target {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pattern-piece {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  background: var(--surface);
+  border-radius: 8px;
+  border: 2px solid var(--secondary);
+  opacity: 0.4;
+}
+
+.pattern-piece.done {
+  opacity: 1;
+  border-color: var(--accent);
+}
+
+.pattern-piece.current {
+  opacity: 1;
+  border-color: var(--text);
+  animation: pulse 1s infinite;
+}
+
+.pattern-pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 340px;
+}
+
+.pool-piece {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  background: var(--surface);
+  border: 2px solid var(--secondary);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.15s;
+}
+
+.pool-piece:active {
+  transform: scale(0.9);
+}
+
+.pool-piece.used {
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* Jigsaw Speed Minigame */
+.jigsaw-speed {
+  align-items: center;
+  gap: 12px;
+}
+
+.jigsaw-reference {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.jigsaw-ref-label {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.jigsaw-small {
+  max-width: 100px !important;
+}
+
+.jigsaw-tile-mini {
+  aspect-ratio: 1;
+  border-radius: 2px;
+}
+
+.jigsaw-grid {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.jigsaw-tile {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: transform 0.1s, border-color 0.15s;
+  padding: 0;
+}
+
+.jigsaw-tile:active {
+  transform: scale(0.92);
+}
+
+.jigsaw-tile.selected {
+  border-color: var(--text);
+  transform: scale(1.05);
+}
+
+.jigsaw-tile.correct {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+
+/* Tile Slide Minigame */
+.tile-slide {
+  align-items: center;
+  gap: 16px;
+}
+
+.tile-info {
+  text-align: center;
+}
+
+.tile-grid {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  max-width: 280px;
+}
+
+.tile-cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 800;
+  background: var(--secondary);
+  border: 2px solid var(--secondary);
+  border-radius: 12px;
+  color: var(--text);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.1s, background-color 0.15s;
+}
+
+.tile-cell:active {
+  transform: scale(0.93);
+}
+
+.tile-cell.empty {
+  background: transparent;
+  border-color: transparent;
+  cursor: default;
+}
+
+.tile-cell.correct {
+  background: rgba(255, 215, 0, 0.15);
+  border-color: var(--accent);
+}
+
+/* Quick Math Minigame */
+.quick-math {
+  align-items: center;
+  gap: 14px;
+}
+
+.math-info {
+  text-align: center;
+}
+
+.math-expression {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 12px 0;
+  color: var(--text);
+}
+
+.math-input {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--accent);
+  text-align: center;
+  min-height: 50px;
+}
+
+.math-keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: 100%;
+  max-width: 260px;
+}
+
+.key-btn {
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, background-color 0.1s;
+}
+
+.key-btn:active {
+  transform: scale(0.93);
+  background: var(--secondary);
+}
+
+.key-del {
+  color: var(--primary);
+}
+
+.key-submit {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* Copycat Grid Minigame */
+.copycat-grid {
+  align-items: center;
+  gap: 12px;
+}
+
+.copycat-info {
+  text-align: center;
+}
+
+.copycat-grids {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  justify-content: center;
+}
+
+.copycat-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  max-width: 180px;
+}
+
+.copycat-label {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.copycat-g {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+}
+
+.copycat-cell {
+  aspect-ratio: 1;
+  border-radius: 5px;
+  border: 2px solid transparent;
+  padding: 0;
+  transition: background-color 0.1s;
+}
+
+.copycat-cell.tappable {
+  cursor: pointer;
+}
+
+.copycat-cell.tappable:active {
+  transform: scale(0.9);
+}
+
+.copycat-cell.correct {
+  border-color: var(--accent);
+}
+
+/* Test mode scroll */
+.test-mode {
+  overflow-y: auto;
+  justify-content: flex-start;
+  padding-top: 40px;
+}
+
+/* Tap in Order Minigame */
+.tap-in-order {
+  align-items: center;
+  gap: 12px;
+}
+
+.tap-info {
+  text-align: center;
+}
+
+.tap-area {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  max-width: 360px;
+}
+
+.tap-number {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--secondary);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s, opacity 0.2s, border-color 0.15s;
+  padding: 0;
+}
+
+.tap-number:active {
+  transform: translate(-50%, -50%) scale(0.85);
+}
+
+.tap-number.done {
+  opacity: 0.15;
+  pointer-events: none;
+  border-color: var(--accent);
+}
+
+.tap-number.wrong {
+  border-color: var(--primary);
+  animation: shake 0.3s;
+}
+
+.tap-number.next {
+  border-color: var(--accent);
+  box-shadow: 0 0 8px rgba(255, 215, 0, 0.3);
+}
+
 /* General minigame container */
 .minigame {
   width: 100%;

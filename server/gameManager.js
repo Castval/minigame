@@ -36,15 +36,10 @@ class GameManager {
   }
 
   generateMinigameSequence() {
-    // Shuffle all minigame types, repeat if needed to fill enough rounds
+    // Pick 10 random unique minigames from the full pool, +1 for possible tiebreaker
     const types = Object.keys(minigames);
-    const sequence = [];
     const shuffled = [...types].sort(() => Math.random() - 0.5);
-    // We need at most 11 rounds (if it goes 5-5 + tiebreaker, but max 10 for now)
-    for (let i = 0; i < 11; i++) {
-      sequence.push(shuffled[i % shuffled.length]);
-    }
-    return sequence;
+    return shuffled.slice(0, 11);
   }
 
   joinRoom(roomCode, playerId, playerName) {
