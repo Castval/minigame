@@ -3,10 +3,18 @@ const http = require('http');
 const { Server } = require('socket.io');
 const { GameManager } = require('./gameManager');
 
+const path = require('path');
+
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server, {
   cors: { origin: '*' }
+});
+
+// Serve static files from client build
+app.use(express.static(path.join(__dirname, '..', 'client', 'dist')));
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, '..', 'client', 'dist', 'index.html'));
 });
 
 const gameManager = new GameManager();
